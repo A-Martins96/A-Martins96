@@ -18,6 +18,15 @@ A maioria dos meus projetos é privada (produtos em operação ou de clientes). 
 | **AE · Design & Tecnologia** | Site, identidade visual e esteira de deploy com validação em CI. | HTML · CSS · JS · GitHub Actions · Netlify | [aesites.com.br](https://aesites.com.br) |
 | **Controle de Estoque** | Projeto acadêmico de orientação a objetos com menu no terminal e tela em Swing. | Java · Swing | [repositório](https://github.com/A-Martins96/controle-estoque-java) |
 
+### Código aberto
+
+| Repositório | O que é | Stack |
+|---|---|---|
+| [orcamento-ia-spring](https://github.com/A-Martins96/orcamento-ia-spring) | API REST que registra gastos por texto ou áudio com Spring AI (Tool Calling e transcrição) e funciona sem a IA. 26 testes. | Java · Spring Boot · Spring AI · JUnit |
+| [dashboard-salarios-dados](https://github.com/A-Martins96/dashboard-salarios-dados) | Dashboard interativo de salários na área de dados (Imersão Alura). | Python · Streamlit · pandas · Plotly |
+| [controle-estoque-java](https://github.com/A-Martins96/controle-estoque-java) | Controle de estoque com POO, menu no terminal e tela em Swing. | Java · Swing |
+| [portfolio](https://github.com/A-Martins96/portfolio) | O código do meu portfólio. | HTML · CSS · JavaScript |
+
 ## Como eu uso IA
 
 - **No produto:** LLMs locais e por API, transcrição de áudio, explicações geradas a partir de dados.
